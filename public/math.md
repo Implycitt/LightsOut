@@ -15,18 +15,19 @@ $$ 0 + 0 = 0 $$
 
 We can then define, $A$, an adjacency matrix, which is an $n^2 \times n^2$ matrix, for the board represented as a graph. If we take each light, or node and represent it as a vertex, we can draw an edge between that vertex and the other vertices that it will affect when pressed. For now we will look at a smaller $3\times3$ example, however the construction of the adjacency matrix can be generalized to any $n \in \mathbb{Z}$
 
-$$ A = \begin{bmatrix}
+```math
+A = \begin{bmatrix}
         Z &I & 0\\
         I &Z & I\\
         0 &I & Z
         \end{bmatrix}
 
-    Z = \begin{bmatrix}
+Z = \begin{bmatrix}
         1 &1 & 0\\
         1 &1 & 1\\
         0 &1 & 1 
         \end{bmatrix}
-$$
+```
 
 The matrix $Z$ is the adjacency matrix for the line graph of nodes in the same row. Since pressing the node also affects its own state, the diagonal of the adjacency matrix gets filled with ones. The matrix $I$ is simply the identity matrix and is necessary to be able to represent vertical connections. The $0$ represents an $n\times n$ matrix filled with zeros - the zero matrix; these nodes are unreachable from the node we are representing.
 
