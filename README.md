@@ -60,6 +60,7 @@ This project was built with Python version 3.14.3. Please ensure that you use at
 * [MAA](https://people.sc.fsu.edu/~jburkardt/classes/imps_2017/11_28/2690705.pdf)
 * [Madsen Lights Out](http://cau.ac.kr/~mhhgtx/courses/LinearAlgebra/references/MadsenLightsOut.pdf)
 * [Wolfram Alpha Lights Out](https://mathworld.wolfram.com/LightsOutPuzzle.html)
+* [Rebecca S. Meyer's The Game Of Lights Out](https://dc.ewu.edu/cgi/viewcontent.cgi?article=1166&context=theses)
 
 ## License
 ---
