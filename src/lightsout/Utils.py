@@ -15,5 +15,3 @@ class Utils:
         a = np.reshape(a, (size*size, size, size))
         a = np.asarray(list(map(ndimage.binary_dilation, a)))
         return np.reshape(a, (size*size, size*size))
-    
-

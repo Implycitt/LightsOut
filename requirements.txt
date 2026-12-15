@@ -14,5 +14,4 @@ PyQt6_sip==13.11.1
 scipy==1.18.0
 setuptools==70.2.0
 sympy==1.14.0
-torch==2.12.1+cpu
 typing_extensions==4.15.0

@@ -1,11 +1,9 @@
-import sys
-
 from random import randint
 from PyQt6.QtWidgets import QWidget, QGridLayout, QPushButton, QVBoxLayout, QHBoxLayout
 from PyQt6.QtCore import QTimer
 import numpy.typing as npt
 
-from Solve import Solver
+from lightsout.Solve import Solver
 
 gridDimensions: int = 5 
 buttonArr: list = list()
