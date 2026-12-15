@@ -7,8 +7,8 @@
 ---
 
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://python.org)
-[![PyQt6](https://img.shields.io/badge/PyQt6-FFD43B?style=for-the-badge&logo=Python&logoColor=blue)](https://pypi.org/projects/PyQt6)
-[![NumPy](https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
+[![PyQt6](https://img.shields.io/badge/PyQt6-FFD43B?&logo=Python&logoColor=blue)](https://pypi.org/projects/PyQt6)
+[![NumPy](https://img.shields.io/badge/NumPy-013243.svg?&logo=numpy&logoColor=white)](https://numpy.org)
 [![uv](https://img.shields.io/badge/uv-261230.svg?logo=uv&logoColor=#de5fe9)](https://docs.astral.sh/uv/)
 
 Lights Out is an electronic puzzle game released by Tiger Electronics in 1995. The game starts with an N x N grid, usually 5x5, of lights in a randomly configured state: on or off. The goal is to turn off all the lights by pressing a sequence of lights that will toggle its direct neighbors. Interestingly, the board can be represented as a matrix, and with the help of some linear algebra we can solve directly for a solution to a given configuration. For those interested, a short explanation of the mathematics behind the solver can be found [here](/public/math.md).
